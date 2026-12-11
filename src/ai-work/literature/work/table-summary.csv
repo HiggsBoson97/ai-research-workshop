@@ -1,3 +1,0 @@
-study,doi,atmosphere,thickness_nm,substrate,temp_C,n_spectra,eg1_as_dep_cm-1,eg1_annealed_cm-1,shift_cm-1,fwhm_as_dep_cm-1,fwhm_annealed_cm-1
-Rossi_2024,10.9999/workshop.2024.0101,dry_N2,220,fused_silica,450,108,144.2 +/- 0.3,142.1 +/- 0.4,-2.1 +/- 0.5,14.8 +/- 0.9,10.6 +/- 0.6
-Chen_2025,10.9999/workshop.2025.0204,humid_air_55RH,80,SiO2_Si,450,42,144.0 +/- 0.4,143.4 +/- 0.5,-0.6 +/- 0.6,NA,NA
